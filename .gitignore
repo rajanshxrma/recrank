@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+# no trailing slash: these are symlinks to an off-iCloud-sync cache dir, and a
+# trailing-slash gitignore pattern only matches real directories, not symlinks
+.venv
+
+# Datasets and checkpoints
+data
+checkpoints
+results/data/

@@ -1,0 +1,18 @@
+{
+  "ranker_auc": 0.7120301793686183,
+  "retrieval_recall_at_k": {
+    "1": 0.7335,
+    "10": 0.9665,
+    "50": 0.9995
+  },
+  "retrieval_pool_size": 100,
+  "retrieval_n_queries": 2000,
+  "ablation": {
+    "pool_size": 100,
+    "n_queries": 500,
+    "retrieval_then_rank_precision_at_1": 0.242,
+    "ranking_only_precision_at_1": 0.048,
+    "retrieval_then_rank_latency_ms": 0.5376019141986035,
+    "ranking_only_latency_ms": 0.2395639318274334
+  }
+}

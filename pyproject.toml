@@ -1,0 +1,33 @@
+[project]
+name = "recrank"
+version = "0.1.0"
+description = "RecRank — a two-tower candidate-retrieval model feeding a deep CTR ranking model, trained and benchmarked on real Criteo click-log data"
+readme = "README.md"
+authors = [
+    { name = "Rajan Sharma", email = "rajansharma9218@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4.0",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.5.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.9.0",
+    "matplotlib>=3.9.0",
+]
+
+[project.scripts]
+recrank = "recrank.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.26,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.27.0",
+]
